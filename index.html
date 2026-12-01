@@ -20,7 +20,7 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/oswald-cyrillic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/golos-text-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261201-2">
   <script>document.documentElement.classList.remove('no-js');</script>
 </head>
 <body>
@@ -210,19 +210,23 @@
           <span class="plan__tag">60 минут · 1 раз в неделю · Онлайн</span>
           <h3 class="plan__title">Индивидуальная работа</h3>
           <p class="muted">Регулярная работа с&nbsp;вашими запросами и&nbsp;целями.</p>
-          <p class="plan__price">10&nbsp;000&nbsp;₽<small>за сессию</small></p>
-          <button class="btn btn--red" type="button" data-contact-open>
-            Записаться на консультацию
-          </button>
+          <div class="plan__footer">
+            <p class="plan__price">10&nbsp;000&nbsp;₽<small>за сессию</small></p>
+            <button class="btn btn--red" type="button" data-contact-open>
+              Записаться на консультацию
+            </button>
+          </div>
         </article>
         <article class="plan plan--beige reveal">
           <span class="plan__tag">120 минут · 1 раз в неделю · Онлайн</span>
           <h3 class="plan__title">Групповая работа</h3>
           <p class="muted">Работа в&nbsp;группе над темами денег, самоценности, целей и&nbsp;личного роста.</p>
-          <p class="plan__note">Новые группы формируются по&nbsp;мере набора участников.</p>
-          <button class="btn btn--ghost" type="button" data-contact-open data-contact-context="group">
-            Хочу в группу
-          </button>
+          <div class="plan__footer">
+            <p class="plan__note">Новые группы формируются по&nbsp;мере набора участников.</p>
+            <button class="btn btn--ghost" type="button" data-contact-open data-contact-context="group">
+              Хочу в группу
+            </button>
+          </div>
         </article>
       </div>
     </div>
